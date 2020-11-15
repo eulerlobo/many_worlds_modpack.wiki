@@ -1,4 +1,4 @@
-**Ores**
+# Ores
 
 [Ore Types](https://github.com/eulerlobo/many_worlds_modpack/wiki/Ores-Types)
 - Ore Refining
