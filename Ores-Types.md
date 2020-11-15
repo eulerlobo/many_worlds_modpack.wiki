@@ -20,6 +20,5 @@ Hematite is a common iron oxide mineral.
 
 Iron ore is a mineral source of iron that can be found in many dimensions.
 
-![](https://minecraft.gamepedia.com/media/4/44/InvSprite.png?version=20201114073308);background-position:-64px -3392px)
 * by-products:
    * Gold
