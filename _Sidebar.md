@@ -1,2 +1,2 @@
 # Ores
-* Ore Refining
+- Ore Refining
