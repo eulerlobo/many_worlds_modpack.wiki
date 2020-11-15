@@ -16,7 +16,7 @@ Magnetite is an oxidated iron ore mineral, normally found in worlds with high ox
 
 Hematite is a common iron oxide mineral.
 
-**Iron Ore**
+**Iron Ore:**
 
 Iron ore is a mineral source of iron that can be found in many dimensions.
 
