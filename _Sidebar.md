@@ -1,4 +1,4 @@
 # Ores
-Ore Types
-Ore Refining
-Ore Generation
+- Ore Types
+- Ore Refining
+- Ore Generation
