@@ -33,3 +33,27 @@ Each mineral contains a group of rocks that can be used to extract the metal. Th
 [Copper ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Copper.png?raw=true)
 
 <img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Copper.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Copper.png" width="200" height="200" />
+
+## Tin Ores:
+
+ - **Teallite**
+
+ - **Cassiterite**
+
+ - **Tin Ore**
+
+[Tin ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Tin.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Tin.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Tin.png" width="200" height="200" />
+
+## Lead Ores:
+
+ - **Galena**
+
+ - **Cerussite**
+
+ - **Lead Ore**
+
+[Lead ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Lead.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Lead.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Lead.png" width="200" height="200" />
