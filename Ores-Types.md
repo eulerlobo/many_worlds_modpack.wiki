@@ -57,3 +57,37 @@ Each mineral contains a group of rocks that can be used to extract the metal. Th
 [Lead ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Lead.png?raw=true)
 
 <img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Lead.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Lead.png" width="200" height="200" />
+
+## Aluminum Ores:
+
+ - **Bauxite**
+
+ - **Leucite**
+
+ - **Aluminum Ore**
+
+[Aluminum ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Aluminum.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Aluminum.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Aluminum.png" width="200" height="200" />
+
+## Nickel Ores:
+
+ - **Pentlandite**
+
+ - **Garnierite**
+
+ - **Nickel Ore**
+
+[Nickel ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Nickel.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Nickel.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Nickel.png" width="200" height="200" />
+
+## Titanium Ores:
+
+ - **Rutile**
+
+ - **Ilmenite**
+
+[Titanium ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Titanium.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Titanium.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Titanium.png" width="200" height="200" />
