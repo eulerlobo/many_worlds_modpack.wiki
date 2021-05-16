@@ -91,3 +91,23 @@ Each mineral contains a group of rocks that can be used to extract the metal. Th
 [Titanium ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Titanium.png?raw=true)
 
 <img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Titanium.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Titanium.png" width="200" height="200" />
+
+## Silver Ores:
+
+ - **Silver Ore**
+
+ - **Native Silver Ore**
+
+[Silver ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Silver.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Silver.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Silver.png" width="200" height="200" />
+
+## Magnesium Ores:
+
+ - **Magnesium Ore**
+
+ - **Magnesite Ore**
+
+[Magnesium ores](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Magnesium.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Magnesium.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Magnesium.png" width="200" height="200" />
