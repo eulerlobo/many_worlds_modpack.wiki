@@ -2,6 +2,8 @@ Each mineral contains a group of rocks that can be used to extract the metal. Th
 
 ## Iron Ores:
 
-**Magnetite:**
-**Hematite:**
-**Iron Ore:**
+**Magnetite**
+
+**Hematite**
+
+**Iron Ore**
