@@ -11,3 +11,13 @@ Each mineral contains a group of rocks that can be used to extract the metal. Th
 [Iron ore image](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Iron.png?raw=true)
 
 <img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Iron.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Iron.png" width="200" height="200" />
+
+## Gold Ores:
+
+ - **Native Gold Ore**
+
+ - **Gold Ore**
+
+[Gold ore image](https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Gold.png?raw=true)
+
+<img src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Gold.png" data-canonical-src="https://github.com/eulerlobo/many_worlds_modpack/blob/master/resources/many_worlds/Ore_Tree_-_Gold.png" width="200" height="200" />
